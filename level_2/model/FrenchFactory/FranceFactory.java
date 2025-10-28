@@ -9,12 +9,12 @@ public class FranceFactory implements AbstractCountryFactory {
 
     @Override
     public Phone createCountryCode(String phoneNumber) {
-        return new FrancePhoneCodeFactory(phoneNumber);
+        return new FrancePhone(phoneNumber);
     }
 
     @Override
     public Address createCountryAddress (String address) {
-        return new FranceAddressCodeFactory(address);
+        return new FranceAddress(address);
     }
 
 }

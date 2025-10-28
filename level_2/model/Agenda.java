@@ -9,9 +9,10 @@ import java.util.List;
 
 public class Agenda {
 
-    private List<Contact> contacts = new ArrayList<>();
+    private List<Contact> contacts;
 
     public Agenda() {
+        this.contacts = new ArrayList<>();
     }
 
     public void addContacts(String name, String phone, String address, AbstractCountryFactory factoryCountry) {

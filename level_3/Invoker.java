@@ -7,15 +7,18 @@ import java.util.List;
 
 public class Invoker {
 
-    private List<Command> commands = new ArrayList<Command>();
+    private final List<Command> commands = new ArrayList<>();
 
-    public void takeOrders(Command command){
+    public void takeOrders(Command command) {
+        if (command == null) {
+            throw new IllegalArgumentException("El comando no puede ser null");
+        }
         commands.add(command);
     }
 
-    public void executeCommands(){
-        for(Command command : commands){
-            command.execute();
+    public void executeOrders() {
+        for (Command c : commands) {
+            c.execute();
         }
         commands.clear();
     }

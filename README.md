@@ -27,7 +27,7 @@ This allows parameterizing objects with operations, delaying execution, and supp
 ---
 🧰 Technologies Used
 
-- **Java 17**
+- **Java 21**
 - **IntelliJ IDEA**
 
 ## ⚙️ How to Use the Repository
